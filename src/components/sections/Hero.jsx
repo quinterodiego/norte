@@ -3,7 +3,7 @@ import { ProductImage } from '../ProductImage';
 export default function Hero() {
   return (
     <section
-      className="relative min-h-screen flex flex-col md:flex-row md:items-center md:justify-between gap-12 sm:gap-14 md:gap-16 lg:gap-20 px-5 sm:px-6 py-16 sm:py-20 md:py-28 lg:py-32 md:px-12 lg:px-20 bg-norte-beige overflow-hidden"
+      className="relative min-h-screen flex flex-col md:flex-row md:items-center md:justify-between gap-10 sm:gap-12 md:gap-10 lg:gap-12 px-5 sm:px-6 py-16 sm:py-20 md:py-28 lg:py-32 md:px-12 lg:px-20 bg-norte-beige overflow-hidden"
       aria-label="NORTE Sistema de Enfoque"
     >
       <div className="flex flex-col items-center md:items-start text-center md:text-left order-2 md:order-1 w-full md:max-w-[400px] lg:max-w-[420px] flex-shrink-0">
@@ -18,7 +18,7 @@ export default function Hero() {
           Un planner diseñado para ordenar tu mente y enfocarte en lo que realmente importa.
         </p>
         <PriceBlock />
-        <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-8 sm:mt-10 w-full sm:w-auto">
+        <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5 mt-8 sm:mt-10 w-full sm:w-auto">
           <a
             href="https://link.mercadopago.com/tu-link-aqui"
             target="_blank"
@@ -29,9 +29,10 @@ export default function Hero() {
           </a>
           <a
             href="#producto"
-            className="inline-flex items-center justify-center min-h-[48px] px-7 py-4 sm:py-3.5 text-base sm:text-sm font-medium text-norte-green/70 hover:text-norte-green transition-colors rounded-sm focus:outline-none focus:ring-2 focus:ring-norte-green focus:ring-offset-2 focus:ring-offset-norte-beige"
+            className="inline-flex items-center gap-1.5 text-sm text-norte-green/65 hover:text-norte-green transition-colors focus:outline-none focus:ring-2 focus:ring-norte-green focus:ring-offset-2 focus:ring-offset-norte-beige rounded-sm"
           >
             Ver detalles
+            <span aria-hidden="true">→</span>
           </a>
         </div>
         <p className="mt-5 sm:mt-6 text-xs sm:text-[13px] text-norte-green/50 max-w-[28ch] md:max-w-none leading-relaxed">
@@ -39,8 +40,8 @@ export default function Hero() {
         </p>
       </div>
 
-      <div className="order-1 md:order-2 w-full flex justify-center md:justify-end md:items-center md:min-h-[82vh] md:flex-1 md:pl-6 lg:pl-8">
-        <div className="w-full max-w-[288px] sm:max-w-[360px] md:max-w-[440px] lg:max-w-[520px] xl:max-w-[560px]">
+      <div className="order-1 md:order-2 w-full flex justify-center md:justify-end md:items-center md:min-h-[82vh] md:flex-1 md:pl-2 lg:pl-4">
+        <div className="w-full max-w-[320px] sm:max-w-[400px] md:max-w-[500px] lg:max-w-[580px] xl:max-w-[620px]">
           <ProductImage
             src="/images/norte-cover-beige-gold.png"
             alt="NORTE Sistema de Enfoque - Planner tapa beige con logo dorado"
@@ -68,14 +69,12 @@ function PriceBlock() {
       <p className="text-[11px] sm:text-xs uppercase tracking-wider text-norte-green/50 font-medium mb-1">
         Preventa
       </p>
-      <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
-        <span className="font-serif text-2xl sm:text-3xl md:text-4xl font-semibold text-norte-green tracking-tight">
-          $29.999
-        </span>
-        <span className="text-sm text-norte-green/40 line-through">
-          Precio final $39.999
-        </span>
-      </div>
+      <p className="font-serif text-2xl sm:text-3xl md:text-4xl font-semibold text-norte-green tracking-tight">
+        $29.999
+      </p>
+      <p className="mt-2 text-sm text-norte-green/40 line-through">
+        Precio final $39.999
+      </p>
     </div>
   );
 }
