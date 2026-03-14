@@ -1,4 +1,5 @@
 import Hero from './components/sections/Hero';
+import ProductoInterior from './components/sections/ProductoInterior';
 import Problema from './components/sections/Problema';
 import Solucion from './components/sections/Solucion';
 import Producto from './components/sections/Producto';
@@ -18,6 +19,7 @@ export default function App() {
       </a>
       <main id="main">
         <Hero />
+        <ProductoInterior />
         <Problema />
         <Solucion />
         <Producto />

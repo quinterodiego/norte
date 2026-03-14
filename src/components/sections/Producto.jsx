@@ -2,6 +2,11 @@ import { ProductImage } from '../ProductImage';
 
 const PRODUCT_IMAGES = [
   {
+    src: '/images/norte-cover-beige-gold.png',
+    alt: 'Tapa del planner NORTE - beige con logo dorado',
+    aspectRatio: 'aspect-[3/4]',
+  },
+  {
     src: '/images/norte-open-spread.png',
     alt: 'Interior del planner NORTE - doble página semanal',
     aspectRatio: 'aspect-[4/3]',
@@ -10,11 +15,6 @@ const PRODUCT_IMAGES = [
     src: '/images/norte-packaging.png',
     alt: 'NORTE - empaque y presentación',
     aspectRatio: 'aspect-[4/3]',
-  },
-  {
-    src: '/images/norte-cover-beige-gold.png',
-    alt: 'Tapa del planner NORTE - beige con logo dorado',
-    aspectRatio: 'aspect-[3/4]',
   },
 ];
 
