@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  /* 16px base evita zoom en iOS y mejora legibilidad en mobile */
+  font-size: 16px;
+}
+
+body {
+  @apply font-sans text-norte-green antialiased;
+  background-color: #F5F0E8;
+}
