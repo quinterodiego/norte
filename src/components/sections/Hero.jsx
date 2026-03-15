@@ -3,10 +3,11 @@ import { ProductImage } from '../ProductImage';
 export default function Hero() {
   return (
     <section
-      className="relative flex flex-col md:flex-row md:items-start gap-4 sm:gap-5 md:gap-4 lg:gap-6 px-4 sm:px-5 md:px-5 lg:px-6 py-8 sm:py-10 md:py-10 lg:py-12 bg-norte-beige overflow-hidden"
+      className="relative px-4 sm:px-5 md:px-6 py-8 sm:py-10 md:py-10 lg:py-12 bg-norte-beige overflow-hidden"
       aria-label="NORTE Sistema de Enfoque"
     >
-      <div className="flex flex-col items-center md:items-start text-center md:text-left order-2 md:order-1 w-full md:max-w-[380px] lg:max-w-[400px] flex-shrink-0">
+      <div className="max-w-5xl mx-auto flex flex-col md:flex-row md:items-center gap-4 md:gap-6 lg:gap-8">
+        <div className="flex flex-col items-center md:items-start text-center md:text-left order-2 md:order-1 w-full md:max-w-[380px] lg:max-w-[400px] flex-shrink-0">
         <Badge />
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tight text-norte-green mt-3 sm:mt-4 leading-[0.96]">
           NORTE
@@ -31,17 +32,18 @@ export default function Hero() {
         <p className="mt-3 sm:mt-4 text-xs sm:text-[13px] text-norte-green/50 max-w-[28ch] md:max-w-none leading-relaxed">
           Primera edición limitada a 50 unidades. Entrega estimada: 30 días.
         </p>
-      </div>
+        </div>
 
-      <div className="order-1 md:order-2 w-full flex justify-center md:justify-end md:items-start md:flex-1 min-w-0">
-        <div className="w-full max-w-[320px] sm:max-w-[380px] md:max-w-[480px] lg:max-w-[560px] xl:max-w-[600px]">
-          <ProductImage
-            src="/images/norte-cover-beige-gold.png"
-            alt="NORTE Sistema de Enfoque - Planner tapa beige con logo dorado"
-            aspectRatio="aspect-[3/4]"
-            objectFit="object-contain"
-            priority
-          />
+        <div className="order-1 md:order-2 w-full flex justify-center md:justify-start md:items-center flex-shrink-0">
+          <div className="w-full max-w-[320px] sm:max-w-[380px] md:max-w-[420px] lg:max-w-[480px]">
+            <ProductImage
+              src="/images/norte-cover-beige-gold.png"
+              alt="NORTE Sistema de Enfoque - Planner tapa beige con logo dorado"
+              aspectRatio="aspect-[3/4]"
+              objectFit="object-contain"
+              priority
+            />
+          </div>
         </div>
       </div>
     </section>
