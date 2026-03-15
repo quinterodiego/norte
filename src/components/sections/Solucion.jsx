@@ -12,7 +12,7 @@ export default function Solucion() {
         <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-semibold text-norte-green text-center mb-5 sm:mb-6">
           Un sistema simple para ordenar la mente
         </h2>
-        <p className="text-norte-green/75 text-center text-base md:text-lg mb-10 sm:mb-14 leading-relaxed">
+        <p className="text-norte-green/75 text-center text-base md:text-lg mb-10 sm:mb-14 leading-relaxed max-w-[40ch] mx-auto">
           NORTE te ayuda a enfocarte en lo importante con una estructura mínima y clara.
         </p>
         <ul className="space-y-6 sm:space-y-8 md:space-y-10">

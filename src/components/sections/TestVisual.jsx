@@ -13,7 +13,7 @@ export default function TestVisual() {
         <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-semibold text-norte-green text-center mb-8 sm:mb-12">
           ¿Tu semana está bajo control?
         </h2>
-        <ul className="space-y-1 sm:space-y-4 mb-8 sm:mb-12">
+        <ul className="space-y-3 sm:space-y-4 mb-8 sm:mb-12" role="list">
           {QUESTIONS.map((q, i) => (
             <li
               key={i}

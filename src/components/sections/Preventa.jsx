@@ -6,11 +6,13 @@ export default function Preventa() {
           Primera edición limitada
         </h2>
         <p className="text-norte-green/75 text-base sm:text-sm mb-8 sm:mb-10">50 unidades disponibles</p>
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 mb-8 sm:mb-10">
-          <span className="text-2xl sm:text-3xl md:text-4xl font-semibold text-norte-green">
+        <div className="mb-8 sm:mb-10">
+          <p className="text-2xl sm:text-3xl md:text-4xl font-semibold text-norte-green font-serif tracking-tight">
             $29.999
-          </span>
-          <span className="text-lg sm:text-xl text-norte-green/50 line-through">$39.999</span>
+          </p>
+          <p className="mt-2 text-base sm:text-lg text-norte-green/40 line-through">
+            Precio final $39.999
+          </p>
         </div>
         <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center w-full sm:w-auto">
           <a

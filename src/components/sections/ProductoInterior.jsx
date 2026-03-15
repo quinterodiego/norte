@@ -3,7 +3,7 @@ import { ProductImage } from '../ProductImage';
 export default function ProductoInterior() {
   return (
     <section
-      className="px-5 sm:px-6 py-16 sm:py-20 md:py-24 bg-norte-beige"
+      className="px-5 sm:px-6 py-16 sm:py-20 md:py-28 bg-norte-beige"
       aria-label="Interior del planner NORTE"
     >
       <div className="max-w-2xl mx-auto text-center">
